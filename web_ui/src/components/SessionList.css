@@ -1,0 +1,103 @@
+.session-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.session-list-header {
+  padding: 15px 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.btn-refresh {
+  width: 100%;
+  padding: 8px;
+  background: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.btn-refresh:hover {
+  background: #e8e8e8;
+}
+
+.session-list-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.session-list-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #999;
+}
+
+.session-list-empty p {
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.session-item {
+  padding: 15px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.session-item:hover {
+  background: #f8f8f8;
+}
+
+.session-item.active {
+  background: #e8eaf6;
+  border-left: 3px solid #667eea;
+}
+
+.session-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.session-item-id {
+  font-weight: 500;
+  font-size: 14px;
+  color: #333;
+}
+
+.session-item-delete {
+  width: 20px;
+  height: 20px;
+  border: none;
+  background: transparent;
+  color: #999;
+  font-size: 20px;
+  line-height: 1;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.session-item-delete:hover {
+  color: #f44336;
+}
+
+.session-item-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #666;
+}
+
+.session-item-messages {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.session-item-time {
+  color: #999;
+}
